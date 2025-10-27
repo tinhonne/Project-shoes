@@ -1,0 +1,23 @@
+.wrapper {
+    position: fixed;
+    width: 83%;
+    top: 1%;
+    bottom: 1%;
+    left: 16%;
+    padding: 10px;
+    box-shadow: 0 2px 6px #2553b91a !important;
+    background-color: #fff;
+    border-radius: 10px;
+}
+
+.content {
+    display: flex;
+    margin-top: 10px;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.date {
+    display: flex;
+    gap: 10px;
+}
